@@ -1,0 +1,7 @@
+{
+" n a m e " : " n 8n - o n - r e n de r " ,
+" p r i va te " : tr ue ,
+" ve r s i o n " : " 1.0.0" ,
+" e n g i n e s " : { " n o de " : " > =18" },
+" s c r i p ts " : { " s ta r t" : " n 8n s ta r t" },
+" de p e n de n c i e s " : { " n 8n " : " ^1.0.0" }}
